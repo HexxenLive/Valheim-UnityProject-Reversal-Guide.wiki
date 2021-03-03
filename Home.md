@@ -1,5 +1,5 @@
 # Valheim Unity Project Guide:
-# Programs needed- uTinyRipper, ILSpy Preview 3, Unity3d 2019.4.20
+# Programs needed- uTinyRipper [Here](https://sourceforge.net/projects/utinyripper/files/latest/download), ILSpy Preview 3 [Here](https://github.com/icsharpcode/ILSpy/releases/tag/v7.0-preview3), Unity3d 2019.4.20 [Here](https://unity3d.com/get-unity/download/archive) Make sure to click 2019.x to find the version of Unity we want.
 
 ### First open uTinyRipper and drag the entire Valheim Folder from steam into it and export to your desired folder(New unity project, so make it a new folder).
 ![](http://www.hexxen.studio/wp-content/uploads/2021/03/Step1.png)
@@ -11,7 +11,7 @@
 ![](http://www.hexxen.studio/wp-content/uploads/2021/03/step3.png)
 ### Now in windows explorer or unity itself- in the projects scripts folder: I search for 1.cs files and delete them as pictured. I then also search for properties folders. Eeach of the assembly_ folders, should have it inside: and delete them as well.
 ![](http://www.hexxen.studio/wp-content/uploads/2021/03/step5.png)
-### Then you'll want to delete/move the broken toonshader(Might not be necessary after changing deferred to built-in). Go into project settings -> graphics and set the deferred shader to built-in.
+###  Go into project settings -> graphics and set the deferred shader to built-in. If the toonshader is still giving errors in the console, delete/move it out of the project.
 ![](http://www.hexxen.studio/wp-content/uploads/2021/03/unitychangedeferred.png)
 ![](http://www.hexxen.studio/wp-content/uploads/2021/03/unitychangematerials.png)
 ### After all this you should have a clean Unity3d Project for valheim.
