@@ -15,5 +15,5 @@
 ![](http://www.hexxen.studio/wp-content/uploads/2021/03/step5.png)
 ###  Go into project settings -> graphics and set the deferred shader to built-in. If the toonshader is still giving errors in the console, delete/move it out of the project.
 ![](http://www.hexxen.studio/wp-content/uploads/2021/03/unitychangedeferred.png)
-![](http://www.hexxen.studio/wp-content/uploads/2021/03/unitychangematerials.png)
+![](http://www.hexxen.studio/wp-content/uploads/2021/03/unitychangematerials2.png)
 ### After all this you should have a clean Unity3d Project for valheim.
