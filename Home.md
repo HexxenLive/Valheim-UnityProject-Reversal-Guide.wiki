@@ -1,6 +1,8 @@
 # Valheim Unity Project Guide:
 # Programs needed- uTinyRipper [Here](https://sourceforge.net/projects/utinyripper/files/latest/download), ILSpy Preview 3 [Here](https://github.com/icsharpcode/ILSpy/releases/tag/v7.0-preview3), Unity3d 2019.4.20 [Here](https://unity3d.com/get-unity/download/archive) Make sure to click 2019.x to find the version of Unity we want.
 
+## CREDITS: @BlueAmulet for teaching me how to do this. @Charlotte for helping me as well! @GeranisaurusRex for getting me to make the guide.
+## Discord: https://discord.gg/z6urRQ9XBY
 ### First open uTinyRipper and drag the entire Valheim Folder from steam into it and export to your desired folder(New unity project, so make it a new folder).
 ![](http://www.hexxen.studio/wp-content/uploads/2021/03/Step1.png)
 ### After its done exporting, open the unity project and let it update(Since youre using 2019.4.20 it will request to update API and such): You'll have a shader error, we'll fix that at the end.
