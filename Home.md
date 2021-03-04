@@ -9,7 +9,7 @@
 ### After its done exporting, open the unity project and let it update(Since youre using 2019.4.20 it will request to update API and such): You'll have a shader error, we'll fix that at the end.
 ![](http://www.hexxen.studio/wp-content/uploads/2021/03/updateproject.png)
 ### Now take ILSpy and set it to C#7.3: then drag all the dlls from the Valheims Managed folder into ILSpy
-### Then highlight the 9 assembly_ 's,right click and save code, to a folder(I made a folder for the dump, but saving directly to the new projects scripts folder should be fine); You should see Ambiguous reference errors. Then move them over to the projects scripts folder if you didnt save directly there.
+### Then highlight the 9 assembly_ 's,right click and save code, to a folder(I made a folder for the dump, but saving directly to the new projects scripts folder should be fine); You should see Ambiguous reference errors. Then move them over to the projects scripts folder if you didnt save directly there. Make sure to replace all where needed.
 ![](http://www.hexxen.studio/wp-content/uploads/2021/03/step2.png)
 ![](http://www.hexxen.studio/wp-content/uploads/2021/03/step3.png)
 ### Now in windows explorer or unity itself- in the projects scripts folder: I search for 1.cs files and delete them as pictured. I then also search for properties folders. Eeach of the assembly_ folders, should have it inside: and delete them as well.
