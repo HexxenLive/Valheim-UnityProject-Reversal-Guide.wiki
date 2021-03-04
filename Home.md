@@ -3,7 +3,7 @@
 ## When installing the UnityEditor you only need PC, Mac, Standalone.
 ## unstripped mscorlib.dll required to fix SteamWorks Ambiguous error(for ILSpy rip).
 
-## CREDITS: @BlueAmulet for teaching me how to do this. @Charlotte for helping me as well! @GeranisaurusRex for getting me to make the guide.
+## CREDITS: @BlueAmulet for teaching me how to do this. @Charlotte for helping me as well! @GeranisaurusRex for getting me to make the guide. @SwazRGB for the mscorlib fix/comparison!
 ## Discord: https://discord.gg/z6urRQ9XBY
 ### First open uTinyRipper and drag the entire Valheim Folder from steam into it and export to your desired folder(New unity project, so make it a new folder).
 ![](http://www.hexxen.studio/wp-content/uploads/2021/03/Step1.png)
